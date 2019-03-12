@@ -1,1 +1,1 @@
-Welcome to the general-repository wiki!
+[Стандарты разработки](https://github.com/perspective-solutions/general-repository/wiki/Стандарты-разработки)
